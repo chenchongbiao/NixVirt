@@ -8,7 +8,7 @@
           type = "github";
           owner = "NixOS";
           repo = "nixpkgs";
-          ref = "nixos-24.11";
+          ref = "nixos-25.05";
         };
     };
 
@@ -18,9 +18,9 @@
 
       nixvirtPythonModulePackage = packages.runCommand "nixvirtPythonModulePackage" { }
         ''
-          mkdir  -p $out/lib/python3.11/site-packages/
-          ln -s ${tool/nixvirt.py} $out/lib/python3.11/site-packages/nixvirt.py
-        '' // { pythonModule = packages.python311; };
+          mkdir  -p $out/lib/python3.12/site-packages/
+          ln -s ${tool/nixvirt.py} $out/lib/python3.12/site-packages/nixvirt.py
+        '' // { pythonModule = packages.python312; };
 
       pythonInterpreterPackage = libvirt: packages.python311.withPackages (ps:
         [
