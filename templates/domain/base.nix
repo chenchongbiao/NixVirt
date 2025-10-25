@@ -24,7 +24,7 @@ let
       driver =
         {
           name = "qemu";
-          type = "qcow2";
+          type = "raw";
           cache = "none";
           discard = "unmap";
         };
